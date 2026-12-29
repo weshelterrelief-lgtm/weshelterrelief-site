@@ -3,6 +3,7 @@
 A static, bilingual (English and Arabic) website. No build step, no server code, no database.
 Every real figure, name, photo and link lives in **one file: `site-config.js`**.
 
+
 ```
 index.html            Landing page
 thank-you/            Return page after a Chuffed donation
