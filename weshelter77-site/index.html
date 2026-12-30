@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-root="./">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WeShelter Relief | Shelter, water and food for families in Gaza</title>
+  <meta name="claude:search" content="Bilingual English and Arabic donation website for WeShelter Relief, a volunteer field relief team in Gaza. Visitors read about winter tents, clean water trucking and family relief baskets, pick a gift amount in pounds and continue to a Chuffed.org checkout. Teal and coral landing page with a donation widget, distribution log, team cards, FAQ and policy pages.">
+  <meta name="description" content="A volunteer field team inside Gaza delivering waterproof tents, clean drinking water and family relief baskets, with dated video of every distribution.">
+  <meta name="theme-color" content="#114B5F">
+  <link rel="canonical" href="https://weshelterrelief.org/">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/img/icon-180.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="WeShelter Relief">
+  <meta property="og:title" content="WeShelter Relief | Shelter, water and food for families in Gaza">
+  <meta property="og:description" content="A volunteer field team inside Gaza. We buy locally, hand aid to families ourselves, and post dated video of every distribution.">
+  <meta property="og:url" content="https://weshelterrelief.org/">
+  <meta property="og:image" content="https://weshelterrelief.org/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script src="site-config.js" defer></script>
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/common.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="home" data-title-key="meta.title" data-desc-key="meta.description">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main">
+    <!-- 1. FULL-BLEED HERO: headline on one side, donation card on the other -->
+    <section id="top" class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" id="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="badge-pill" data-i18n="hero.kicker">Direct field relief in Gaza</p>
+          <h1 id="hero-title" class="hero-title">Warm shelter, clean water, and food for displaced families across Gaza delivered directly by our field team.</h1>
+          <p class="hero-sub" data-i18n="hero.subline">Working daily within displacement camps in Gaza to source urgent supplies locally and verify every delivery via video.</p>
+          <div class="hero-actions">
+            <a class="btn btn-white btn-pill btn-hero2" href="#projects"><span data-i18n="hero.explore">Explore projects</span></a>
+          </div>
+        </div>
+
+        <!-- Donation card: hands off to Chuffed after showing the amount -->
+        <div class="quick" id="donate" aria-labelledby="widget-title">
+          <div class="quick-top">
+            <h2 id="widget-title" class="quick-title" data-i18n="widget.title">Help a family in Gaza today</h2>
+            <div class="tabs" id="freq-seg" role="radiogroup" data-i18n-attr="aria-label:widget.frequency">
+              <button type="button" role="radio" class="tab" data-freq="once" aria-checked="true" data-i18n="widget.oneTime">One-time</button>
+              <button type="button" role="radio" class="tab" data-freq="monthly" aria-checked="false" data-i18n="widget.monthly">Monthly</button>
+            </div>
+          </div>
+          <div class="tiers" id="tiers" role="radiogroup" data-i18n-attr="aria-label:widget.amount"></div>
+          <div class="custom-wrap" id="custom-wrap" hidden>
+            <label for="custom-amount" class="field-label" data-i18n="widget.custom">Other amount (£)</label>
+            <div class="custom-field">
+              <span class="custom-prefix" aria-hidden="true">£</span>
+              <input id="custom-amount" type="number" inputmode="decimal" min="1" step="1" dir="ltr" data-i18n-attr="placeholder:widget.customPlaceholder" aria-describedby="custom-error">
+            </div>
+            <p class="field-error" id="custom-error" role="alert" hidden></p>
+          </div>
+          <div class="impact-box" aria-live="polite">
+            <p class="impact-title" id="impact-title"></p>
+            <p class="impact-line" id="impact-line"></p>
+          </div>
+          <button type="button" class="btn btn-coral btn-block btn-pill" id="widget-continue"><span data-i18n="widget.button">Continue to secure checkout</span></button>
+          <ul class="pay-marks" id="pay-marks"></ul>
+          <p class="widget-secure"><span class="secure-icon" id="secure-icon"></span><span data-i18n="widget.secureLine">Secure, encrypted payment process via Stripe &amp; Chuffed</span></p>
+        </div>
+      </div>
+      <p class="hero-caption" id="hero-caption"></p>
+    </section>
+
+    <!-- 2. FROM YOUR SUPPORT TO DIRECT IMPACT, then 3. IMPACT COUNTERS -->
+    <section id="how" class="section section-soft" aria-labelledby="hub-title">
+      <div class="container">
+        <header class="section-head center-head">
+          <h2 id="hub-title" class="section-title" data-i18n="hub.title">From Your Support to Direct, Life-Changing Impact</h2>
+          <span class="title-rule" aria-hidden="true"></span>
+          <p class="section-lead" data-i18n="hub.lead">We identify the most urgent needs across displacement camps and turn your support into warm shelter, safe water, and food delivered hand-to-hand.</p>
+        </header>
+        <div class="hub">
+          <article class="hub-card" id="hub-a"></article>
+          <div class="hub-center" aria-hidden="true" id="hub-center"></div>
+          <article class="hub-card" id="hub-b"></article>
+        </div>
+        <div id="impact" class="impact-row" hidden>
+          <div class="impact-head">
+            <h3 class="impact-heading" data-i18n="metrics.heading">Your support on the ground</h3>
+            <p class="metrics-date" id="metrics-date" hidden></p>
+          </div>
+          <ul class="metrics-grid" id="metrics-grid"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. URGENT RELIEF PROJECTS -->
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head center-head">
+          <p class="eyebrow" data-i18n="campaigns.label">Urgent Field Response</p>
+          <h2 id="projects-title" class="section-title" data-i18n="campaigns.title">Our Urgent Relief Projects</h2>
+          <span class="title-rule" aria-hidden="true"></span>
+        </header>
+        <div class="cards-3" id="project-cards"></div>
+      </div>
+    </section>
+
+    <!-- 5. FIELD VERIFICATION -->
+    <section id="log" class="section section-soft" aria-labelledby="log-title" hidden>
+      <div class="container">
+        <header class="section-head center-head">
+          <h2 id="log-title" class="section-title" data-i18n="log.heading">Field Verification and Impact</h2>
+          <span class="title-rule" aria-hidden="true"></span>
+          <p class="section-lead" data-i18n="log.intro">We document our field projects on video and in photos from the displacement camps of the Gaza Strip, so you can see the real impact of your giving.</p>
+        </header>
+        <ul class="trust-badges" id="trust-badges"></ul>
+        <div class="verify" id="log-wrap"></div>
+      </div>
+    </section>
+
+    <!-- 6. TEAM -->
+    <section id="team" class="section" aria-labelledby="team-title">
+      <div class="container">
+        <header class="section-head center-head">
+          <h2 id="team-title" class="section-title" data-i18n="team.heading">Our Team Behind the Mission</h2>
+          <span class="title-rule" aria-hidden="true"></span>
+        </header>
+        <div class="cards-3 team-grid" id="team-cards"></div>
+      </div>
+    </section>
+
+    <!-- 7a. EMOTIONAL BANNER -->
+    <section id="banner" class="banner" aria-labelledby="banner-title">
+      <div class="banner-media" id="banner-media"></div>
+      <svg class="geo geo-banner" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+        <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M-80 470 L250 70 L580 470" stroke-width="34"/>
+          <path d="M250 70 V470" stroke-width="18"/>
+          <path d="M1520 470 L1190 70 L860 470" stroke-width="34"/>
+          <path d="M1190 70 V470" stroke-width="18"/>
+          <path d="M-40 410 C 120 360, 240 460, 400 410 S 680 360, 840 410 S 1120 460, 1280 410 S 1480 360, 1560 400" stroke-width="16"/>
+          <path d="M-40 462 C 120 412, 240 512, 400 462 S 680 412, 840 462 S 1120 512, 1280 462 S 1480 412, 1560 452" stroke-width="16"/>
+        </g>
+      </svg>
+      <div class="container banner-inner">
+        <h2 id="banner-title" class="banner-title" data-i18n="banner.headline">Donate today and become part of a story of warmth and dignity written every day in Gaza</h2>
+        <a class="btn btn-coral btn-pill btn-xl" href="#donate"><span data-i18n="banner.button">Donate now</span></a>
+      </div>
+      <svg class="banner-wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 Q 60 0 120 30 T 240 30 T 360 30 T 480 30 T 600 30 T 720 30 T 840 30 T 960 30 T 1080 30 T 1200 30 T 1320 30 T 1440 30 V 60 H 0 Z"/></svg>
+    </section>
+
+    <!-- 7b. INSTITUTIONAL PARTNERSHIPS -->
+    <section id="partners" class="strip-wrap" aria-labelledby="partners-title">
+      <div class="container">
+        <div class="strip">
+          <svg class="geo geo-corner" viewBox="0 0 400 300" aria-hidden="true" focusable="false">
+            <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M70 250 L240 40 L410 250" stroke-width="22"/>
+              <path d="M240 40 V250" stroke-width="12"/>
+              <path d="M40 232 C 100 206, 150 258, 210 232 S 320 206, 380 232 S 440 258, 470 236" stroke-width="10"/>
+              <path d="M40 266 C 100 240, 150 292, 210 266 S 320 240, 380 266 S 440 292, 470 270" stroke-width="10"/>
+            </g>
+          </svg>
+          <div class="strip-text">
+            <h2 id="partners-title" class="strip-title" data-i18n="strip.title">Partnerships, major grants and inquiries</h2>
+            <p id="partners-body"></p>
+          </div>
+          <div class="strip-actions" id="strip-actions"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7c. FAQ -->
+    <section id="faq" class="section section-faq" aria-labelledby="faq-title">
+      <div class="container container-narrow">
+        <header class="section-head center-head">
+          <h2 id="faq-title" class="section-title" data-i18n="faq.heading">Questions donors ask</h2>
+          <span class="title-rule" aria-hidden="true"></span>
+        </header>
+        <div class="faq panel" id="faq-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <!-- VIDEO PROOF DIALOG -->
+  <dialog id="video-dialog" class="dialog dialog-video" aria-labelledby="video-title">
+    <div class="dialog-inner" id="video-inner"></div>
+  </dialog>
+
+  <noscript>
+    <div class="noscript"><a href="https://chuffed.org/pay/campaign/019cb7f0-fc34-7b72-86c9-20cf3638e930" rel="noopener">Donate on Chuffed.org</a> · <a href="https://wa.me/970597286383" rel="noopener">WhatsApp</a> · info@weshelterrelief.org</div>
+  </noscript>
+</body>
+</html>

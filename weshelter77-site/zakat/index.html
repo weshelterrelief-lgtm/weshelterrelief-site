@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zakat policy | WeShelter Relief</title>
+  <meta name="description" content="How WeShelter Relief keeps Zakat separate and who receives it.">
+  <meta name="theme-color" content="#114B5F">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://weshelterrelief.org/zakat/">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <script src="../site-config.js" defer></script>
+  <script src="../assets/js/i18n.js" defer></script>
+  <script src="../assets/js/common.js" defer></script>
+  <script src="../assets/js/policy.js" defer></script>
+</head>
+<body data-page="policy" data-policy-key="policy.zakat">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
+  <header id="site-header" class="site-header"></header>
+  <main id="main">
+    <section class="page-hero"><div class="container">
+      <h1 data-i18n="policy.zakat">Zakat policy</h1>
+      <p class="page-meta" id="last-updated" hidden></p>
+    </div></section>
+    <div class="container"><article class="prose">
+
+<div data-lang-block="en" lang="en" dir="ltr">
+  <p class="notice-coral" data-zakat-off>We are not able to take Zakat yet. Sadaqah is welcome. This page sets out how Zakat will be handled once our separate Zakat campaign opens.</p>
+
+  <h2>A separate campaign for Zakat</h2>
+  <p>Zakat is collected in its own Chuffed campaign, used only for Zakat. It is never mixed with Sadaqah or general gifts, and it is recorded separately.</p>
+
+  <h2>The method we follow</h2>
+  <p data-show-if="zakat.method">We follow <span data-cfg="zakat.method"></span>.</p>
+  <p data-show-if="!zakat.method">We will name the scholar or method we follow here before we take any Zakat.</p>
+
+  <h2>Who receives Zakat</h2>
+  <p><span data-show-if="zakat.eligibility">Zakat goes only to families who are eligible under <span data-cfg="zakat.eligibility"></span>.</span><span data-show-if="!zakat.eligibility">Zakat goes only to families who are eligible to receive it.</span><span data-show-if="zakat.assessment"> Our field team checks each family by <span data-cfg="zakat.assessment"></span>.</span></p>
+
+  <h2>Running and transfer costs</h2>
+  <p data-show-if="zakat.noAdminShare">No share of Zakat is used for running or transfer costs.</p>
+  <p data-show-if="!zakat.noAdminShare&&zakat.costsCoveredBy"><span data-cfg="zakat.costsCoveredBy"></span></p>
+  <p data-show-if="!zakat.noAdminShare&&!zakat.costsCoveredBy">We will explain here how running and transfer costs for Zakat are covered before we take any Zakat.</p>
+
+  <h2>When Zakat is given out</h2>
+  <p data-show-if="zakat.distributeWithinWeeks">We aim to hand out Zakat within <span data-cfg="zakat.distributeWithinWeeks"></span> weeks of it reaching our field team.</p>
+  <p data-show-if="!zakat.distributeWithinWeeks">We hand out Zakat as soon as we can after it reaches our field team.</p>
+
+  <h2>How we report</h2>
+  <p>Zakat deliveries are marked “Zakat” in our <a href="../#log">distribution log</a>, with the date, place, cost and video like every other delivery.</p>
+
+  <h2>If we can’t use a gift as Zakat</h2>
+  <p>If we are not able to use a gift as Zakat, for example because it reached us in the wrong campaign, we contact you first and ask what you would like us to do.</p>
+
+  <h2>Questions</h2>
+  <p>Write to <a data-email href="mailto:info@weshelterrelief.org">info@weshelterrelief.org</a>.</p>
+</div>
+
+<div data-lang-block="ar" lang="ar" dir="rtl" hidden>
+  <p class="notice-coral" data-zakat-off>لا نستقبل أموال الزكاة حاليًا، ونرحّب بصدقاتكم. توضّح هذه الصفحة كيف سنتعامل مع الزكاة عند افتتاح حملة الزكاة المستقلة.</p>
+
+  <h2>حملة مستقلة للزكاة</h2>
+  <p>تُجمَع أموال الزكاة في حملة مستقلة على Chuffed مخصّصة للزكاة فقط، ولا تُخلَط أبدًا بأموال الصدقات أو التبرعات العامة، وتُسجَّل بشكل منفصل.</p>
+
+  <h2>المرجعية التي نتبعها</h2>
+  <p data-show-if="zakat.method">نعتمد في ذلك على <span data-cfg="zakat.method"></span>.</p>
+  <p data-show-if="!zakat.method">سنذكر هنا اسم الشيخ أو المرجعية الشرعية التي نعتمدها قبل استقبال أي أموال للزكاة.</p>
+
+  <h2>من يستحق الزكاة</h2>
+  <p><span data-show-if="zakat.eligibility">لا تُصرَف الزكاة إلا للعائلات المستحقّة وفق <span data-cfg="zakat.eligibility"></span>.</span><span data-show-if="!zakat.eligibility">لا تُصرَف الزكاة إلا للعائلات المستحقّة لها.</span><span data-show-if="zakat.assessment"> ويتحقّق فريقنا الميداني من كل عائلة عبر <span data-cfg="zakat.assessment"></span>.</span></p>
+
+  <h2>المصاريف التشغيلية وتكاليف التحويل</h2>
+  <p data-show-if="zakat.noAdminShare">لا نقتطع من أموال الزكاة أي نسبة للمصاريف التشغيلية أو تكاليف التحويل.</p>
+  <p data-show-if="!zakat.noAdminShare&&zakat.costsCoveredBy"><span data-cfg="zakat.costsCoveredBy"></span></p>
+  <p data-show-if="!zakat.noAdminShare&&!zakat.costsCoveredBy">سنوضّح هنا كيف تُغطّى المصاريف التشغيلية وتكاليف التحويل الخاصة بالزكاة قبل استقبال أي أموال لها.</p>
+
+  <h2>موعد توزيع الزكاة</h2>
+  <p data-show-if="zakat.distributeWithinWeeks">نسعى إلى توزيع الزكاة خلال <span data-cfg="zakat.distributeWithinWeeks"></span> أسابيع من وصولها إلى فريقنا الميداني.</p>
+  <p data-show-if="!zakat.distributeWithinWeeks">نوزّع الزكاة في أقرب وقت ممكن بعد وصولها إلى فريقنا الميداني.</p>
+
+  <h2>كيف نوثّق ذلك</h2>
+  <p>تُعلَّم عمليات توزيع الزكاة بكلمة «زكاة» في <a href="../#log">سجلّ التوزيع</a>، مع التاريخ والمكان والتكلفة والمقطع المصوّر كسائر عمليات التوزيع.</p>
+
+  <h2>إن تعذّر استخدام التبرع كزكاة</h2>
+  <p>إن لم نتمكّن من استخدام تبرع ما كزكاة، كأن يصلنا عبر الحملة الخطأ، نتواصل معك أولًا ونسألك عمّا تريد أن نفعله به.</p>
+
+  <h2>للاستفسار</h2>
+  <p>راسلنا على <a data-email href="mailto:info@weshelterrelief.org" dir="ltr">info@weshelterrelief.org</a>.</p>
+</div>
+
+      <p><a class="back-link" href="../"><span data-i18n="policy.back">Back to the home page</span></a></p>
+    </article></div>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+</body>
+</html>
