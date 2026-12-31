@@ -261,6 +261,7 @@
     links.forEach(function (l) {
       ul.appendChild(el("li", null, [el("a", { href: base + l[0], "data-nav": l[0] }, [t(l[1])])]));
     });
+         ul.appendChild(el("li", null, [el("a", { href: r + "blog/" }, [lang === "ar" ? "المدونة" : "Blog"])]));
     nav.appendChild(ul);
 
     var toggle = el("div", { class: "lang-toggle", role: "group", "aria-label": "Language / اللغة" }, [
@@ -391,7 +392,8 @@
           li(r + "privacy/", t("footer.privacy")),
           li(r + "terms/", t("footer.terms")),
           li(r + "refunds/", t("footer.refunds")),
-          get("zakat.enabled") === true ? li(r + "zakat/", t("footer.zakat")) : null
+          get("zakat.enabled") === true ? li(r + "zakat/", t("footer.zakat")) : null,
+           li(r + "blog/", lang === "ar" ? "المدونة" : "Blog")
         ].filter(Boolean))
       ]),
       socials.length ? el("div", { class: "footer-col" }, [
