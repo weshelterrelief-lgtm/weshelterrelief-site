@@ -21,30 +21,6 @@
   <script src="../../site-config.js" defer></script>
   <script src="../../assets/js/i18n.js" defer></script>
   <script src="../../assets/js/common.js" defer></script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Delivering Clean Drinking Water to Displaced Families in Gaza",
-    "description": "Field report detailing clean water well operations and daily drinking water distribution for displaced families in Gaza.",
-    "author": {
-      "@type": "Organization",
-      "name": "WeShelter Relief",
-      "url": "https://weshelterrelief.org/"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "WeShelter Relief",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://weshelterrelief.org/assets/img/icon-180.png"
-      }
-    },
-    "datePublished": "2026-12-31",
-    "dateModified": "2026-12-31",
-    "mainEntityOfPage": "https://weshelterrelief.org/blog/clean-water-gaza-update/"
-  }
-  </script>
 </head>
 <body data-page="article">
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -54,7 +30,6 @@
     <article class="section">
       <div class="container" style="max-width: 780px; line-height: 1.8;">
 
-        <!-- English Version -->
         <div id="content-en">
           <p style="margin-bottom: 16px;"><a href="../" style="color: #114B5F; font-weight: 600;">← Back to Field Updates</a></p>
           <span style="font-size: 0.9rem; color: #114B5F; font-weight: 600;">Field Report • December 31, 2026</span>
@@ -80,7 +55,6 @@
           </div>
         </div>
 
-        <!-- Arabic Version -->
         <div id="content-ar" dir="rtl" style="display: none; text-align: right;">
           <p style="margin-bottom: 16px;"><a href="../" style="color: #114B5F; font-weight: 600;">→ العودة إلى التحديثات الميدانية</a></p>
           <span style="font-size: 0.9rem; color: #114B5F; font-weight: 600;">تقرير ميداني • 31 ديسمبر 2026</span>
@@ -113,22 +87,18 @@
   <footer id="site-footer" class="site-footer"></footer>
 
   <script>
-    (function () {
-      function syncArticleLang() {
-        var lang = document.documentElement.lang || localStorage.getItem("lang") || "en";
-        var isAr = lang.toLowerCase().startsWith("ar");
-        var enBox = document.getElementById("content-en");
-        var arBox = document.getElementById("content-ar");
-        if (enBox && arBox) {
-          enBox.style.display = isAr ? "none" : "block";
-          arBox.style.display = isAr ? "block" : "none";
-        }
+    setInterval(function () {
+      var isAr = document.documentElement.dir === "rtl" || 
+                 document.documentElement.lang === "ar" || 
+                 localStorage.getItem("weshelter_lang") === "ar" ||
+                 localStorage.getItem("lang") === "ar";
+      var enBox = document.getElementById("content-en");
+      var arBox = document.getElementById("content-ar");
+      if (enBox && arBox) {
+        enBox.style.display = isAr ? "none" : "block";
+        arBox.style.display = isAr ? "block" : "none";
       }
-      syncArticleLang();
-      var observer = new MutationObserver(syncArticleLang);
-      observer.observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
-      document.addEventListener("click", function () { setTimeout(syncArticleLang, 50); });
-    })();
+    }, 200);
   </script>
 </body>
 </html>
