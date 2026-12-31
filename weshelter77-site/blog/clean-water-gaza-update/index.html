@@ -21,6 +21,9 @@
   <script src="../../site-config.js" defer></script>
   <script src="../../assets/js/i18n.js" defer></script>
   <script src="../../assets/js/common.js" defer></script>
+  <style>
+    .hidden-lang { display: none !important; }
+  </style>
 </head>
 <body data-page="article">
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -55,7 +58,7 @@
           </div>
         </div>
 
-        <div id="content-ar" dir="rtl" style="display: none; text-align: right;">
+        <div id="content-ar" dir="rtl" class="hidden-lang" style="text-align: right;">
           <p style="margin-bottom: 16px;"><a href="../" style="color: #114B5F; font-weight: 600;">→ العودة إلى التحديثات الميدانية</a></p>
           <span style="font-size: 0.9rem; color: #114B5F; font-weight: 600;">تقرير ميداني • 31 ديسمبر 2026</span>
           <h1 style="margin: 12px 0 20px;">توفير مياه الشرب النظيفة للعائلات النازحة في غزة</h1>
@@ -87,18 +90,37 @@
   <footer id="site-footer" class="site-footer"></footer>
 
   <script>
-    setInterval(function () {
-      var isAr = document.documentElement.dir === "rtl" || 
-                 document.documentElement.lang === "ar" || 
-                 localStorage.getItem("weshelter_lang") === "ar" ||
-                 localStorage.getItem("lang") === "ar";
-      var enBox = document.getElementById("content-en");
-      var arBox = document.getElementById("content-ar");
-      if (enBox && arBox) {
-        enBox.style.display = isAr ? "none" : "block";
-        arBox.style.display = isAr ? "block" : "none";
+    (function () {
+      function showLang(lang) {
+        var enBox = document.getElementById("content-en");
+        var arBox = document.getElementById("content-ar");
+        if (!enBox || !arBox) return;
+        if (lang === "ar") {
+          enBox.classList.add("hidden-lang");
+          arBox.classList.remove("hidden-lang");
+        } else {
+          arBox.classList.add("hidden-lang");
+          enBox.classList.remove("hidden-lang");
+        }
       }
-    }, 200);
+
+      // Check initial state
+      setTimeout(function () {
+        var htmlDir = document.documentElement.dir;
+        var htmlLang = document.documentElement.lang;
+        if (htmlDir === "rtl" || htmlLang === "ar") showLang("ar");
+      }, 150);
+
+      // Listen directly to clicks on EN / عربي buttons
+      document.addEventListener("click", function (e) {
+        var text = (e.target && e.target.innerText) ? e.target.innerText.trim() : "";
+        if (text === "عربي") {
+          showLang("ar");
+        } else if (text === "EN") {
+          showLang("en");
+        }
+      });
+    })();
   </script>
 </body>
 </html>
