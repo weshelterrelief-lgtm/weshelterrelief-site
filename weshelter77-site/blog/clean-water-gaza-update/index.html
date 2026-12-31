@@ -21,9 +21,6 @@
   <script src="../../site-config.js" defer></script>
   <script src="../../assets/js/i18n.js" defer></script>
   <script src="../../assets/js/common.js" defer></script>
-  <style>
-    .hidden-lang { display: none !important; }
-  </style>
 </head>
 <body data-page="article">
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -33,7 +30,7 @@
     <article class="section">
       <div class="container" style="max-width: 780px; line-height: 1.8;">
 
-        <div id="content-en">
+        <div data-lang-block="en">
           <p style="margin-bottom: 16px;"><a href="../" style="color: #114B5F; font-weight: 600;">← Back to Field Updates</a></p>
           <span style="font-size: 0.9rem; color: #114B5F; font-weight: 600;">Field Report • December 31, 2026</span>
           <h1 style="margin: 12px 0 20px;">Delivering Clean Drinking Water to Displaced Families in Gaza</h1>
@@ -58,7 +55,7 @@
           </div>
         </div>
 
-        <div id="content-ar" dir="rtl" class="hidden-lang" style="text-align: right;">
+        <div data-lang-block="ar" hidden>
           <p style="margin-bottom: 16px;"><a href="../" style="color: #114B5F; font-weight: 600;">→ العودة إلى التحديثات الميدانية</a></p>
           <span style="font-size: 0.9rem; color: #114B5F; font-weight: 600;">تقرير ميداني • 31 ديسمبر 2026</span>
           <h1 style="margin: 12px 0 20px;">توفير مياه الشرب النظيفة للعائلات النازحة في غزة</h1>
@@ -88,39 +85,5 @@
   </main>
 
   <footer id="site-footer" class="site-footer"></footer>
-
-  <script>
-    (function () {
-      function showLang(lang) {
-        var enBox = document.getElementById("content-en");
-        var arBox = document.getElementById("content-ar");
-        if (!enBox || !arBox) return;
-        if (lang === "ar") {
-          enBox.classList.add("hidden-lang");
-          arBox.classList.remove("hidden-lang");
-        } else {
-          arBox.classList.add("hidden-lang");
-          enBox.classList.remove("hidden-lang");
-        }
-      }
-
-      // Check initial state
-      setTimeout(function () {
-        var htmlDir = document.documentElement.dir;
-        var htmlLang = document.documentElement.lang;
-        if (htmlDir === "rtl" || htmlLang === "ar") showLang("ar");
-      }, 150);
-
-      // Listen directly to clicks on EN / عربي buttons
-      document.addEventListener("click", function (e) {
-        var text = (e.target && e.target.innerText) ? e.target.innerText.trim() : "";
-        if (text === "عربي") {
-          showLang("ar");
-        } else if (text === "EN") {
-          showLang("en");
-        }
-      });
-    })();
-  </script>
 </body>
 </html>
